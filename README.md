@@ -6,7 +6,7 @@
 
 [![Version](https://img.shields.io/badge/version-v12.11-blue.svg)](https://github.com/Barkhordari-dev/NezamMonitor/releases) [![.NET 10](https://img.shields.io/badge/.NET-10.0-purple.svg)](https://dotnet.microsoft.com/) [![WPF](https://img.shields.io/badge/UI-WPF-orange.svg)](https://learn.microsoft.com/en-us/dotnet/desktop/wpf/) [![Windows](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6.svg)](https://github.com/Barkhordari-dev/NezamMonitor/releases) [![SQLCipher](https://img.shields.io/badge/Database-SQLCipher-green.svg)](https://www.zetetic.net/sqlcipher/)
 
-[🌐 وب‌سایت معرفی و دانلود](https://nezammonitor-pro.ai.studio/) · [⬇️ دریافت آخرین نسخه](https://github.com/Barkhordari-dev/NezamMonitor/releases) · [🤖 نسخه اندروید](https://github.com/Barkhordari-dev/NezamMonitor-Android-UI)
+[🌐 وب‌سایت معرفی و دانلود](https://nezammonitor-pro-app.ai.studio/) · [⬇️ دریافت آخرین نسخه](https://github.com/Barkhordari-dev/NezamMonitor/releases) · [🤖 نسخه اندروید](https://github.com/Barkhordari-dev/NezamMonitor-Android-UI)
 
 ---
 
@@ -16,7 +16,7 @@
 
 با یک بار ورود به سامانه، همهٔ پرونده‌ها، مشخصات مهندسین، وضعیت مراحل و اطلاعات مالی به‌صورت خودکار استخراج و در پایگاه دادهٔ محلیِ رمزنگاری‌شده ذخیره می‌شوند؛ بعد از آن دیگر نیازی به ورود مکرر به سامانه و استخراج دستی اطلاعات نیست — همه‌چیز روی رایانهٔ خودتان قابل جستجو، ویرایش، پیگیری و گزارش‌گیری است، حتی بدون اینترنت.
 
-🎬 [معرفی ویدیویی کامل برنامه (ویندوز و اندروید)](https://nezammonitor-pro.ai.studio/) — در ۸ فصل کوتاه با استخراج خودکار پرونده‌ها، محاسبه حق‌الزحمه، تولید گزارش‌های Word و PDF و همگام‌سازی امن آشنا شوید.
+🎬 [معرفی ویدیویی کامل برنامه (ویندوز و اندروید)](https://nezammonitor-pro-app.ai.studio/) — در ۸ فصل کوتاه با استخراج خودکار پرونده‌ها، محاسبه حق‌الزحمه، تولید گزارش‌های Word و PDF و همگام‌سازی امن آشنا شوید.
 
 ## نمایی از برنامه
 
